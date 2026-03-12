@@ -1,0 +1,11 @@
+img {
+    width: 400px;
+}
+
+.movie-detail-card {
+    display: inline-block;
+}
+
+.movie-item {
+    display: inline-block;
+}
