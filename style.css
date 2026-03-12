@@ -81,8 +81,8 @@ select:hover {
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     gap: 30px;
     padding: 80px 0;
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
+    git remote add origin https: //github.com/firemanthinks-svg/movide.git  background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
     border-radius: 20px;
     margin: 20px;
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -181,7 +181,7 @@ select:hover {
 }
 
 .tog {
-    background: #ff0055;
+    background: #0ac561;
     padding: 4px 10px;
     font-size: 12px;
     border-radius: 20px;
@@ -199,7 +199,7 @@ select:hover {
     border: none;
     font-weight: bold;
     cursor: pointer;
-    background: linear-gradient(45deg, #ff0055, #ff6600);
+
     color: white;
     transition: 0.4s;
 }
